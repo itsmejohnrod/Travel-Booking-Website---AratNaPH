@@ -1,0 +1,140 @@
+body {
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f7fa;
+}
+header {
+    background:#d9eaf1;
+    padding:10px 40px;
+    height: auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #ccc;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+header nav a:hover {
+    background: #e0e0e0;
+}
+
+header nav a.active {
+    background: white; /* Active link style */
+    color: #000;
+}
+
+   .auth-links a {
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: bold;
+        color: #000;
+    }
+
+    .auth-links a:hover {
+        text-decoration: underline;
+    }
+
+.logo img {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+.title {
+    text-align:center;
+    font-size:40px;
+    margin-top:30px;
+    margin-bottom:20px;
+}
+.grid {
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+.card {
+    display:flex;
+    gap:20px;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card.clickable {
+    cursor: pointer;
+}
+.card.clickable:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.card img {
+    width:40%;
+    border-radius:12px;
+    object-fit:cover;
+}
+.info h3 {
+    margin:0;
+    font-size:20px;
+}
+.location {
+    margin:5px 0;
+    color:#0077cc;
+    font-size:14px;
+    text-decoration:underline;
+    cursor:pointer;
+}
+.rating {
+    margin-top:10px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+    font-weight:bold;
+}
+.score {
+    background:#e6f0ff;
+    padding:6px 12px;
+    border-radius:8px;
+}
+.btn {
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:8px;
+    border:1px solid #333;
+    background:white;
+    cursor:pointer;
+}
+
+footer {
+    background: #d9eaf1;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+footer h4 { margin-bottom: 10px; }
+/* Added styles for anchor tags in footer for fixed quick links */
+footer a {
+    display: block;
+    margin: 6px 0;
+    text-decoration: none;
+    color: #333;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+

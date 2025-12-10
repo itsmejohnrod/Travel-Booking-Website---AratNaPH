@@ -1,0 +1,27 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fa; }
+header { background: #d9eaf1; padding: 15px 40px; height: 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ccc; position: fixed; top: 0; left: 0; right: 0; z-index: 1000; }
+header nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; background: #fff; padding: 6px 12px; border-radius: 20px; }
+.logo img { height: 60px; width: auto; display: block; }
+.main-wrapper { padding-top: 90px; }
+/* Gallery styles */
+.gallery-modal { position: fixed; inset: 0; display:flex; align-items:center; justify-content:center; z-index:2000; }
+.gallery-modal.hidden { display:none; }
+.gallery-backdrop { position: absolute; inset:0; background: rgba(0,0,0,0.75); }
+.gallery-content { position: relative; z-index:1; max-width:90%; width:900px; background: transparent; display:flex; align-items:center; justify-content:center; }
+.gallery-content img { max-width:100%; max-height:80vh; border-radius:6px; box-shadow:0 8px 30px rgba(0,0,0,0.6); }
+.gallery-prev, .gallery-next, .gallery-close { position: absolute; background: rgba(255,255,255,0.9); border: none; font-size:28px; padding:8px 12px; border-radius:6px; cursor:pointer; }
+.gallery-prev { left: 10px; }
+.gallery-next { right: 10px; }
+.gallery-close { top: 10px; right: 10px; font-size:20px; padding:6px 10px; }
+.gallery-thumbs { margin-top:12px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+.gallery-thumbs img { width:72px; height:48px; object-fit:cover; border-radius:4px; cursor:pointer; opacity:0.8; border:2px solid transparent; }
+.gallery-thumbs img.active { opacity:1; border-color:#fff; box-shadow:0 2px 8px rgba(0,0,0,0.3); }
+/* Footer styles to match other pages */
+footer { background: #333; color: white; padding: 30px 40px; margin-top: 40px; }
+.footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1200px; margin: 0 auto; }
+footer a { color: #ccc; text-decoration: none; display: block; margin-top: 5px; }
+footer h4 { color: #d9eaf1; margin-bottom: 10px; }
+@media (max-width: 768px) {
+    .footer-grid { grid-template-columns: 1fr; }
+}
+

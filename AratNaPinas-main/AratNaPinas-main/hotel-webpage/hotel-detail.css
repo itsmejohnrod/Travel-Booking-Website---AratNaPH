@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f5f7fa; }
+header { background: #d9eaf1; padding: 15px 40px; height: 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ccc; position: fixed; top: 0; left: 0; right: 0; z-index: 1000; }
+header nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; background: #fff; padding: 6px 12px; border-radius: 20px; }
+.logo img { height: 60px; width: auto; display: block; }
+.main-wrapper { padding-top: 90px; }
+.ring-2 { box-shadow: 0 0 0 2px #3b82f6; }
+

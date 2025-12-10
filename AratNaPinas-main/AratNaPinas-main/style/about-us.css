@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef7fb;
+    color: #333;
+}
+
+/* Consistent Header Styles */
+header {
+    background: #d9eaf1;
+    padding: 10px 40px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo img {
+    height: 60px; /* Normalized logo size */
+    width: auto;
+    display: block;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+header nav a:hover {
+    background: #e0e0e0;
+}
+
+header nav a.active {
+    background: white; /* Active link style */
+    color: #000;
+}
+
+.auth-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+/* End Header Styles */
+
+/* About Page Specific Styles */
+.hero {
+    position: relative;
+    background: url('../images/haha.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 40px; /* Reduced height */
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Slightly darker overlay for contrast */
+    z-index: 1;
+}
+
+.hero .overlay {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.content-section {
+    max-width: 900px;
+    margin: 40px auto 60px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.content-section h2, .content-section h3 {
+    color: #007BFF;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+/* End About Page Specific Styles */
+
+/* Consistent Footer Styles */
+footer {
+    background: #d9eaf1;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+footer h4 { margin-bottom: 10px; }
+footer a { /* Change P tags to A tags and style them */
+    display: block;
+    margin: 6px 0;
+    text-decoration: none;
+    color: #333;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+/* End Footer Styles */
+
+@media (max-width: 768px) {
+    header, .footer-grid {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    header nav {
+        margin-top: 15px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+

@@ -1,0 +1,183 @@
+body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        color: #333;
+    }
+
+    /* Consistent Header Styles */
+    header {
+        background: #d9eaf1;
+        padding: 10px 40px;
+        height: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .logo img {
+        height: 60px; /* Normalized logo size */
+        width: auto;
+        display: block;
+    }
+
+    header nav a {
+        margin: 0 10px;
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+        padding: 6px 12px;
+        border-radius: 20px;
+    }
+
+    header nav a:hover {
+        background: #e0e0e0;
+    }
+
+    header nav a.active {
+        background: white; /* Active link style */
+        color: #000;
+    }
+
+    .auth-links a {
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: bold;
+        color: #000;
+    }
+
+    .auth-links a:hover {
+        text-decoration: underline;
+    }
+    /* End Header Styles */
+
+    /* Destination Page Specific Styles */
+    .title {
+        text-align: center;
+        font-size: 36px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    .grid {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 0 20px;
+    }
+
+    .card {
+        display: flex;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+        width: 50%;
+        object-fit: cover;
+    }
+
+    .info {
+        padding: 20px;
+        width: 50%;
+    }
+
+    .info h3 {
+        margin: 5px 0;
+        font-size: 22px;
+        color: #007BFF;
+    }
+
+    .info p {
+        font-size: 14px;
+        color: #444;
+        line-height: 1.4;
+    }
+
+    .highlights {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .info ul {
+        margin: 5px 0 15px 15px;
+        font-size: 14px;
+        padding-left: 0;
+        list-style-type: none;
+    }
+
+    .info ul li::before {
+        content: "• ";
+        color: #007BFF;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-left: -1em;
+    }
+
+    .info button {
+        padding: 10px 20px;
+        border-radius: 8px;
+        border: 1px solid #333;
+        background: #fff;
+        cursor: pointer;
+        transition: background 0.3s, color 0.3s;
+    }
+
+    .info button:hover {
+        background: #333;
+        color: white;
+    }
+    /* End Destination Page Specific Styles */
+
+    /* Consistent Footer Styles */
+    footer {
+        background: #d9eaf1;
+        padding: 40px 20px;
+        margin-top: 60px;
+    }
+    .footer-grid {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+    footer h4 { margin-bottom: 10px; }
+    footer a { /* Change P tags to A tags and style them */
+        display: block;
+        margin: 6px 0;
+        text-decoration: none;
+        color: #333;
+    }
+    footer a:hover {
+        text-decoration: underline;
+    }
+    /* End Footer Styles */
+
+    /* Responsive Design for Destination Grid */
+    @media (max-width: 992px) {
+        .grid {
+            grid-template-columns: 1fr;
+        }
+        .card {
+            flex-direction: column;
+        }
+        .card img, .info {
+            width: 100%;
+        }
+        .card img {
+            height: 250px;
+        }
+    }

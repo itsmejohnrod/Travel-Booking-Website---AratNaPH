@@ -1,0 +1,199 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #333;
+}
+
+/* Consistent Header Styles */
+header {
+    background: #d9eaf1;
+    padding: 10px 40px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo img {
+    height: 60px; /* Normalized logo size */
+    width: auto;
+    display: block;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+header nav a:hover {
+    background: #e0e0e0;
+}
+
+header nav a.active {
+    background: white; /* Active link style */
+    color: #000;
+}
+
+.auth-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+/* End Header Styles */
+
+/* Contact Page Specific Styles */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    margin-top: 40px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555;
+    font-size: 18px;
+}
+
+.contact-options {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+.contact-box {
+    background: #eaeaea;
+    padding: 25px;
+    width: 300px; /* Fixed invalid width */
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-box i { /* Use Font Awesome icon for better quality */
+    font-size: 28px;
+    color: #007BFF;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.contact-box h3 {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.message-box {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    background: #e6e6e6;
+    padding: 50px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.message-box h2 {
+    margin-bottom: 20px;
+}
+
+.message-box form {
+    width: 100%;
+}
+
+.name-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.message-box input[type="text"],
+.message-box input[type="email"],
+.message-box input[type="tel"],
+.message-box textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.name-row input {
+    flex: 1;
+}
+
+.message-box textarea {
+    resize: vertical;
+}
+
+.message-box button {
+    background: #007BFF;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+}
+/* End Contact Page Specific Styles */
+
+/* Consistent Footer Styles */
+footer {
+    background: #d9eaf1;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+footer h4 { margin-bottom: 10px; }
+footer a { /* Change P tags to A tags and style them */
+    display: block;
+    margin: 6px 0;
+    text-decoration: none;
+    color: #333;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+/* End Footer Styles */
+
+@media (max-width: 768px) {
+    header, .footer-grid {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    header nav {
+        margin-top: 15px;
+    }
+    .contact-options {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
